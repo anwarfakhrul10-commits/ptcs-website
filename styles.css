@@ -390,9 +390,9 @@ option { background: #1a1f5e; color: white; }
 .kpi-card { background: rgba(255,255,255,0.04); backdrop-filter: blur(16px); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.25rem; display: flex; align-items: center; gap: 1rem; transition: var(--transition); cursor: default; }
 .kpi-card:hover { border-color: rgba(255,255,255,0.2); transform: translateY(-2px); }
 .kpi-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.kpi-data { display: flex; flex-direction: column; }
+.kpi-data, .kpi-info { display: flex; flex-direction: column; }
 .kpi-num { font-size: 1.6rem; font-weight: 800; line-height: 1; color: var(--accent, var(--primary)); }
-.kpi-lbl { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.25rem; font-weight: 500; }
+.kpi-lbl, .kpi-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.25rem; font-weight: 500; }
 
 /* WIDGET */
 .dash-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
