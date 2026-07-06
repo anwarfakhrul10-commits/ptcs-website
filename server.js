@@ -149,6 +149,16 @@ db.exec(`
     comment TEXT NOT NULL,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP
   );
+
+  CREATE TABLE IF NOT EXISTS contact_messages (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    full_name TEXT NOT NULL,
+    email TEXT NOT NULL,
+    subject TEXT,
+    message TEXT NOT NULL,
+    is_read INTEGER DEFAULT 0,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+  );
 `);
 
 // ===================== SEED DATA =====================
@@ -532,6 +542,29 @@ app.patch('/api/admin/users/:id/role', (req, res) => {
 
 app.delete('/api/admin/users/:id', (req, res) => {
   db.prepare('DELETE FROM users WHERE id = ?').run(req.params.id);
+  res.json({ success: true });
+});
+
+// --- CONTACT MESSAGES ---
+app.post('/api/contact', (req, res) => {
+  const { full_name, email, subject, message } = req.body;
+  if (!full_name || !email || !message) return res.status(400).json({ error: 'Missing fields' });
+  db.prepare('INSERT INTO contact_messages (full_name, email, subject, message) VALUES (?,?,?,?)').run(full_name, email, subject || '', message);
+  res.json({ success: true });
+});
+
+app.get('/api/admin/contact', (req, res) => {
+  const rows = db.prepare('SELECT * FROM contact_messages ORDER BY created_at DESC').all();
+  res.json(rows);
+});
+
+app.patch('/api/admin/contact/:id/read', (req, res) => {
+  db.prepare('UPDATE contact_messages SET is_read = 1 WHERE id = ?').run(req.params.id);
+  res.json({ success: true });
+});
+
+app.delete('/api/admin/contact/:id', (req, res) => {
+  db.prepare('DELETE FROM contact_messages WHERE id = ?').run(req.params.id);
   res.json({ success: true });
 });
 

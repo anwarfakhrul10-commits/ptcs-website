@@ -743,6 +743,7 @@
         <button class="admin-tab" onclick="showAdminTab('appointments')">All Appointments</button>
         <button class="admin-tab" onclick="showAdminTab('students')">Students</button>
         <button class="admin-tab" onclick="showAdminTab('gallery')">Gallery</button>
+        <button class="admin-tab" onclick="showAdminTab('contact')" id="contactTabBtn">Contact Messages <span id="contactBadge" style="display:none;background:#ef4444;color:#fff;border-radius:10px;padding:0 6px;font-size:0.7rem;margin-left:4px"></span></button>
       </div>
 
       <!-- TAB: USER MANAGEMENT -->
@@ -777,6 +778,14 @@
         <div class="glass-card">
           <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem">Gallery Items</h3>
           <div id="adminGalleryGrid" class="photo-grid"></div>
+        </div>
+      </div>
+
+      <!-- TAB: CONTACT MESSAGES -->
+      <div class="admin-panel" id="adminPanel-contact">
+        <div class="glass-card">
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem">Contact Messages</h3>
+          <div id="adminContactTable"></div>
         </div>
       </div>
 

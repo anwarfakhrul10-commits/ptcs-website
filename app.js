@@ -711,7 +711,7 @@ async function loadAdminDashboard() {
 
 function showAdminTab(tab) {
   document.querySelectorAll('.admin-tab').forEach((t, i) => {
-    const tabs = ['users','appointments','students','gallery'];
+    const tabs = ['users','appointments','students','gallery','contact'];
     t.classList.toggle('active', tabs[i] === tab);
   });
   document.querySelectorAll('.admin-panel').forEach(p => p.classList.remove('active'));
@@ -721,6 +721,7 @@ function showAdminTab(tab) {
   if (tab === 'appointments') loadAdminAppointments();
   if (tab === 'students')     loadAdminStudents();
   if (tab === 'gallery')      loadAdminGallery();
+  if (tab === 'contact')      loadAdminContact();
 }
 
 async function loadAdminUsers() {
@@ -882,6 +883,45 @@ async function deleteGalleryPhotoAdmin(id, btn) {
   }
 }
 
+/* ===================== ADMIN CONTACT ===================== */
+async function loadAdminContact() {
+  const msgs = await apiFetch('/admin/contact');
+  const el = document.getElementById('adminContactTable');
+  if (!el) return;
+  if (!msgs?.length) { el.innerHTML = '<p style="opacity:0.5;text-align:center;padding:2rem">No contact messages yet.</p>'; return; }
+
+  const unread = msgs.filter(m => !m.is_read).length;
+  const badge = document.getElementById('contactBadge');
+  if (badge) { badge.textContent = unread; badge.style.display = unread ? 'inline' : 'none'; }
+
+  el.innerHTML = `<table class="admin-table"><thead><tr>
+    <th>Name</th><th>Email</th><th>Subject</th><th>Message</th><th>Date</th><th>Action</th>
+  </tr></thead><tbody>
+  ${msgs.map(m => `<tr style="${m.is_read ? '' : 'background:rgba(99,102,241,0.08)'}">
+    <td><strong>${esc(m.full_name)}</strong>${m.is_read ? '' : ' <span style="color:#6366F1;font-size:0.7rem">NEW</span>'}</td>
+    <td>${esc(m.email)}</td>
+    <td>${esc(m.subject||'—')}</td>
+    <td style="max-width:250px;white-space:normal">${esc(m.message)}</td>
+    <td style="white-space:nowrap;font-size:0.8rem">${m.created_at?.slice(0,16)||''}</td>
+    <td style="white-space:nowrap">
+      ${!m.is_read ? `<button class="btn-approve" onclick="markContactRead(${m.id},this)">Mark Read</button>` : ''}
+      <button class="btn-danger-sm" onclick="deleteContact(${m.id},this)">Delete</button>
+    </td>
+  </tr>`).join('')}
+  </tbody></table>`;
+}
+
+async function markContactRead(id, btn) {
+  const res = await apiFetch(`/admin/contact/${id}/read`, { method: 'PATCH' });
+  if (res?.success) loadAdminContact();
+}
+
+async function deleteContact(id, btn) {
+  if (!confirm('Delete this message?')) return;
+  const res = await apiFetch(`/admin/contact/${id}`, { method: 'DELETE' });
+  if (res?.success) { btn.closest('tr').remove(); showToast('Message deleted'); }
+}
+
 /* ===================== STUDENTS ===================== */
 async function loadStudents() {
   const students = await apiFetch('/students');
@@ -930,6 +970,22 @@ async function deleteMessage(id, btn) {
   } else {
     showToast('Could not delete message');
   }
+}
+
+async function submitContact(e) {
+  e.preventDefault();
+  const form = e.target;
+  const full_name = form.querySelector('input[type="text"]').value.trim();
+  const email    = form.querySelector('input[type="email"]').value.trim();
+  const subject  = form.querySelectorAll('input[type="text"]')[1]?.value.trim() || form.querySelector('input[placeholder="How can we help?"]')?.value.trim() || '';
+  const message  = form.querySelector('textarea').value.trim();
+  if (!full_name || !email || !message) { showToast('Please fill in all required fields'); return; }
+  const btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  const res = await apiFetch('/contact', { method: 'POST', body: { full_name, email, subject, message } });
+  btn.disabled = false; btn.textContent = 'Send Message';
+  if (res?.success) { showToast('Message sent to admin!'); form.reset(); }
+  else showToast('Failed to send message. Please try again.');
 }
 
 function openLightbox(url) {
