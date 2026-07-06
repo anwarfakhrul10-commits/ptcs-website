@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PTCS — Parent-Teacher Communication System</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- AURORA BACKGROUND -->
+<div class="aurora-bg">
+  <div class="aurora a1"></div>
+  <div class="aurora a2"></div>
+  <div class="aurora a3"></div>
+</div>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <rect width="32" height="32" rx="10" fill="url(#logoGrad)"/>
+        <path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="24" cy="22" r="4" fill="#10B981"/>
+        <defs><linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+      </svg>
+      <span>PTCS</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a onclick="showPage('home')" class="nav-link active" data-page="home">Home</a>
+      <a onclick="showPage('features')" class="nav-link" data-page="features">Features</a>
+      <a onclick="showPage('about')" class="nav-link" data-page="about">About</a>
+      <a onclick="showPage('contact')" class="nav-link" data-page="contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-ghost" onclick="showPage('login')">Sign In</button>
+      <button class="btn-primary" onclick="showPage('login')">Get Started</button>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===================== PAGES ===================== -->
+
+<!-- HOME PAGE -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Trusted by 500+ Schools in Malaysia
+    </div>
+    <h1 class="hero-title">
+      Connecting <span class="gradient-text">Parents & Teachers</span><br>for Better Student Outcomes
+    </h1>
+    <p class="hero-sub">A unified digital platform designed for special needs education — real-time messaging, progress tracking, appointment scheduling, and more.</p>
+    <div class="hero-cta">
+
+      <button class="btn-glass btn-lg" onclick="showPage('features')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        See Features
+      </button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">10K+</span>
+        <span class="stat-lbl">Active Users</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">500+</span>
+        <span class="stat-lbl">Schools</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">98%</span>
+        <span class="stat-lbl">Satisfaction</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">24/7</span>
+        <span class="stat-lbl">Support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS PREVIEW -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-eyebrow">Core Features</p>
+      <h2 class="section-title">Everything you need in one place</h2>
+      <p class="section-sub">Designed specifically for special needs education environments in Malaysia</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card" onclick="showPage('dashboard-teacher')">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        </div>
+        <h3>Teacher Dashboard</h3>
+        <p>Manage classes, track student progress, and communicate with parents all from one central hub.</p>
+        <span class="feat-arrow">Explore →</span>
+      </div>
+      <div class="feat-card" onclick="showPage('messaging')">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#10B981,#059669)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>Real-Time Messaging</h3>
+        <p>Instant, secure messaging between parents and teachers with read receipts and file sharing.</p>
+        <span class="feat-arrow">Explore →</span>
+      </div>
+      <div class="feat-card" onclick="showPage('progress')">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Progress Reports</h3>
+        <p>Daily and weekly student progress reports with behavioral tracking and academic milestones.</p>
+        <span class="feat-arrow">Explore →</span>
+      </div>
+      <div class="feat-card" onclick="showPage('appointments')">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#06B6D4,#3B82F6)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3>Appointment Scheduling</h3>
+        <p>Book parent-teacher meetings, set reminders, and manage your schedule effortlessly.</p>
+        <span class="feat-arrow">Explore →</span>
+      </div>
+      <div class="feat-card" onclick="showPage('gallery')">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <h3>Activity Gallery</h3>
+        <p>Share photos and videos of classroom activities, keeping parents informed and engaged.</p>
+        <span class="feat-arrow">Explore →</span>
+      </div>
+      <div class="feat-card" onclick="showPage('students')">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#14B8A6,#6366F1)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Student Profiles</h3>
+        <p>Comprehensive student profiles with IEP goals, medical info, and development history.</p>
+        <span class="feat-arrow">Explore →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-eyebrow">How It Works</p>
+      <h2 class="section-title">Simple. Powerful. Secure.</h2>
+    </div>
+    <div class="steps-row">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3>Register & Setup</h3>
+        <p>School admin creates accounts for teachers and parents. Students are linked automatically.</p>
+      </div>
+      <div class="step-arrow">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(99,102,241,0.6)" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3>Connect & Communicate</h3>
+        <p>Parents and teachers connect instantly through secure messaging and notifications.</p>
+      </div>
+      <div class="step-arrow">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(99,102,241,0.6)" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3>Track & Improve</h3>
+        <p>Monitor student progress with detailed reports, behavioral logs, and milestone tracking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-eyebrow">Testimonials</p>
+      <h2 class="section-title">Loved by educators & families</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"PTCS transformed how I communicate with parents. I can share daily updates and schedule meetings in minutes."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">AT</div>
+          <div><strong>Amirah Tan</strong><span>Special Needs Teacher, KL</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"As a parent, I finally feel involved in my son's education. The progress reports and photo updates are amazing."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#10B981,#059669)">RH</div>
+          <div><strong>Razif Hassan</strong><span>Parent, Selangor</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Managing our school's communication has never been easier. The admin dashboard gives us complete visibility."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">SZ</div>
+          <div><strong>Siti Zainab</strong><span>Principal, Penang</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-content">
+      <h2>Ready to transform parent-teacher communication?</h2>
+      <p>Join hundreds of Malaysian schools already using PTCS to support special needs students.</p>
+      <button class="btn-primary btn-lg" onclick="showPage('login')">Sign Up Now</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#fg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="fg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg>
+          <span>PTCS</span>
+        </div>
+        <p>Parent-Teacher Communication System for Special Needs Education in Malaysia.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a onclick="showPage('features')">Features</a>
+          <a onclick="showPage('dashboard-teacher')">Dashboard</a>
+          <a onclick="showPage('messaging')">Messaging</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a onclick="showPage('about')">About</a>
+          <a onclick="showPage('contact')">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PTCS — Kolej Profesional MARA Beranang · BCS2402-034 · Fakhrul Anwar</p>
+    </div>
+  </footer>
+</div>
+
+<!-- FEATURES PAGE -->
+<div class="page" id="page-features">
+  <section class="inner-hero">
+    <p class="section-eyebrow">Platform Features</p>
+    <h1 class="section-title">Powerful tools for meaningful connections</h1>
+    <p class="section-sub">Every feature is crafted for the unique needs of special education environments</p>
+  </section>
+  <section class="section">
+    <div class="features-detailed">
+      <div class="feat-detail-card" onclick="showPage('messaging')">
+        <div class="feat-icon-lg" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="feat-detail-text">
+          <h3>Real-Time Messaging</h3>
+          <p>Secure, instant messaging between parents and teachers. Supports text, images, voice notes, and document sharing. Message read receipts and notification alerts.</p>
+          <ul><li>End-to-end encrypted messages</li><li>File & image sharing</li><li>Read receipts & notifications</li><li>Multi-language support (BM/EN)</li></ul>
+          <button class="btn-primary" onclick="showPage('messaging')">Open Messaging →</button>
+        </div>
+      </div>
+      <div class="feat-detail-card reverse" onclick="showPage('progress')">
+        <div class="feat-icon-lg" style="background:linear-gradient(135deg,#10B981,#059669)">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div class="feat-detail-text">
+          <h3>Progress Tracking & Reports</h3>
+          <p>Comprehensive daily and weekly reports covering academic performance, behavioral patterns, therapy sessions, and IEP goal achievements.</p>
+          <ul><li>Daily behavior logs</li><li>IEP goal tracking</li><li>Academic milestone reports</li><li>Downloadable PDF reports</li></ul>
+          <button class="btn-primary" onclick="showPage('progress')">View Progress →</button>
+        </div>
+      </div>
+      <div class="feat-detail-card" onclick="showPage('appointments')">
+        <div class="feat-icon-lg" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <div class="feat-detail-text">
+          <h3>Smart Appointment Scheduling</h3>
+          <p>Easily schedule parent-teacher meetings, therapy sessions, and school events. Automated reminders via email and in-app notifications.</p>
+          <ul><li>Calendar-based booking</li><li>Automated email reminders</li><li>Conflict detection</li><li>Virtual meeting links</li></ul>
+          <button class="btn-primary" onclick="showPage('appointments')">Book Appointment →</button>
+        </div>
+      </div>
+      <div class="feat-detail-card reverse" onclick="showPage('gallery')">
+        <div class="feat-icon-lg" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <div class="feat-detail-text">
+          <h3>Activity Gallery & Updates</h3>
+          <p>Teachers share classroom moments through photos and short videos. Parents stay connected to their child's daily school experience.</p>
+          <ul><li>Photo & video uploads</li><li>Activity categorization</li><li>Parent comments & reactions</li><li>Privacy-controlled sharing</li></ul>
+          <button class="btn-primary" onclick="showPage('gallery')">View Gallery →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT PAGE -->
+<div class="page" id="page-about">
+  <section class="inner-hero">
+    <p class="section-eyebrow">About PTCS</p>
+    <h1 class="section-title">Built for Special Needs Education</h1>
+    <p class="section-sub">A Final Year Project by Fakhrul Anwar, Diploma in Computer Science, Kolej Profesional MARA Beranang</p>
+  </section>
+  <section class="section">
+    <div class="about-grid">
+      <div class="glass-card">
+        <h3>Our Mission</h3>
+        <p>To bridge the communication gap between parents and teachers in special needs education settings, ensuring every child receives consistent support both at school and at home.</p>
+      </div>
+      <div class="glass-card">
+        <h3>The Problem</h3>
+        <p>Parents of special needs children often lack real-time insight into their child's daily progress. Teachers struggle to efficiently communicate updates to multiple families. PTCS solves both challenges.</p>
+      </div>
+      <div class="glass-card">
+        <h3>Our Solution</h3>
+        <p>A unified digital platform that connects all stakeholders — parents, teachers, and administrators — with real-time messaging, progress tracking, and scheduling tools designed specifically for special education.</p>
+      </div>
+      <div class="glass-card">
+        <h3>Technology Stack</h3>
+        <p>Built with modern web technologies including PHP, MySQL, HTML5, CSS3, and JavaScript. Hosted on a secure cloud infrastructure with 99.9% uptime guarantee.</p>
+      </div>
+    </div>
+    <div class="team-section">
+      <h2 class="section-title" style="margin-bottom:2rem">Project Team</h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">FA</div>
+          <h4>Fakhrul Anwar</h4>
+          <p>Developer & Researcher</p>
+          <span class="badge-role">BCS2402-034</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#10B981,#059669)">RS</div>
+          <h4>Pn. Rozana Suman</h4>
+          <p>Project Supervisor</p>
+          <span class="badge-role">Lecturer</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">NZ</div>
+          <h4>Pn. Nini Aniza</h4>
+          <p>Project Evaluator</p>
+          <span class="badge-role">Lecturer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT PAGE -->
+<div class="page" id="page-contact">
+  <section class="inner-hero">
+    <p class="section-eyebrow">Get In Touch</p>
+    <h1 class="section-title">We're here to help</h1>
+    <p class="section-sub">Have questions? Reach out to our support team anytime.</p>
+  </section>
+  <section class="section">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><strong>Address</strong><p>Kolej Profesional MARA Beranang, Selangor, Malaysia</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><strong>Email</strong><p>anwarfakhrul10@gmail.com</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><strong>Phone</strong><p>+60 3-XXXX XXXX</p></div>
+        </div>
+      </div>
+      <form class="contact-form glass-card" onsubmit="submitContact(event)">
+        <h3>Send a Message</h3>
+        <div class="form-group">
+          <label for="cname">Full Name</label>
+          <input type="text" id="cname" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="cemail">Email Address</label>
+          <input type="email" id="cemail" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="csubject">Subject</label>
+          <input type="text" id="csubject" placeholder="How can we help?">
+        </div>
+        <div class="form-group">
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" rows="4" placeholder="Your message..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%">Send Message</button>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- LOGIN PAGE -->
+<div class="page" id="page-login">
+  <section class="auth-section">
+    <div class="auth-card glass-card">
+      <div class="auth-logo">
+        <svg width="48" height="48" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#ag)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="ag" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg>
+        <h2>Welcome to PTCS</h2>
+        <p>Sign in to continue</p>
+      </div>
+      <div class="role-select">
+        <button class="role-btn active" onclick="selectRole(this,'teacher')">Teacher</button>
+        <button class="role-btn" onclick="selectRole(this,'parent')">Parent</button>
+        <button class="role-btn" onclick="selectRole(this,'admin')">Admin</button>
+      </div>
+      <form onsubmit="doLogin(event)">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="loginEmail" placeholder="Enter your email">
+          <span class="field-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPass" placeholder="Enter your password">
+          <span class="field-error" id="passError"></span>
+        </div>
+        <div class="form-row-space">
+          <label class="checkbox-label"><input type="checkbox"> Remember me</label>
+          <a class="link-text">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;margin-top:1rem">Sign In</button>
+      </form>
+      <p style="text-align:center;margin-top:1.5rem;opacity:0.7;font-size:0.875rem">Don't have an account? <a class="link-text" onclick="showPage('contact')">Contact your school admin to register</a></p>
+    </div>
+  </section>
+</div>
+
+<!-- TEACHER DASHBOARD -->
+<div class="page" id="page-dashboard-teacher">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#sg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="sg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg>
+        <span>PTCS</span>
+      </div>
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">AT</div>
+        <div><strong>Amirah Tan</strong><small>Teacher · Class 6A</small></div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="slink active" onclick="showPage('dashboard-teacher')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink" onclick="showPage('messaging')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages <span class="badge-notif">3</span></a>
+        <a class="slink" onclick="showPage('students')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Students</a>
+        <a class="slink" onclick="showPage('progress')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Progress</a>
+        <a class="slink" onclick="showPage('appointments')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+        <a class="slink" onclick="showPage('gallery')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="signOut()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        Sign Out
+      </button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <div>
+          <h1>Good morning, Amirah!</h1>
+          <p class="muted">Sunday, 15 June 2026 · Class 6A Special Education</p>
+        </div>
+        <button class="btn-primary" onclick="showPage('progress')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          New Report
+        </button>
+      </div>
+
+      <!-- KPI CARDS -->
+      <div class="kpi-grid">
+        <div class="kpi-card" style="--accent:#6366F1">
+          <div class="kpi-icon" style="background:rgba(99,102,241,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div class="kpi-data"><span class="kpi-num">18</span><span class="kpi-lbl">Total Students</span></div>
+        </div>
+        <div class="kpi-card" style="--accent:#10B981">
+          <div class="kpi-icon" style="background:rgba(16,185,129,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div class="kpi-data"><span class="kpi-num">3</span><span class="kpi-lbl">New Messages</span></div>
+        </div>
+        <div class="kpi-card" style="--accent:#F59E0B">
+          <div class="kpi-icon" style="background:rgba(245,158,11,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <div class="kpi-data"><span class="kpi-num">2</span><span class="kpi-lbl">Appointments Today</span></div>
+        </div>
+        <div class="kpi-card" style="--accent:#EC4899">
+          <div class="kpi-icon" style="background:rgba(236,72,153,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC4899" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <div class="kpi-data"><span class="kpi-num">85%</span><span class="kpi-lbl">Reports Submitted</span></div>
+        </div>
+      </div>
+
+      <div class="dash-cols">
+        <!-- RECENT MESSAGES -->
+        <div class="glass-card dash-widget">
+          <div class="widget-header">
+            <h3>Recent Messages</h3>
+            <button class="btn-ghost-sm" onclick="showPage('messaging')">View All →</button>
+          </div>
+          <div class="msg-list">
+            <div class="msg-item unread" onclick="showPage('messaging')">
+              <div class="msg-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">RA</div>
+              <div class="msg-body">
+                <strong>Razif Hassan</strong>
+                <p>Assalamualaikum, boleh saya tanya pasal...</p>
+                <small>10 min ago</small>
+              </div>
+              <div class="msg-dot"></div>
+            </div>
+            <div class="msg-item unread" onclick="showPage('messaging')">
+              <div class="msg-avatar" style="background:linear-gradient(135deg,#10B981,#059669)">NK</div>
+              <div class="msg-body">
+                <strong>Nor Khatijah</strong>
+                <p>Thank you for today's progress report!</p>
+                <small>1 hr ago</small>
+              </div>
+              <div class="msg-dot"></div>
+            </div>
+            <div class="msg-item" onclick="showPage('messaging')">
+              <div class="msg-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">AM</div>
+              <div class="msg-body">
+                <strong>Ahmad Mustafa</strong>
+                <p>Can we reschedule Monday's meeting?</p>
+                <small>Yesterday</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TODAY'S SCHEDULE -->
+        <div class="glass-card dash-widget">
+          <div class="widget-header">
+            <h3>Today's Schedule</h3>
+            <button class="btn-ghost-sm" onclick="showPage('appointments')">View Calendar →</button>
+          </div>
+          <div class="schedule-list">
+            <div class="sched-item">
+              <div class="sched-time">9:00 AM</div>
+              <div class="sched-body">
+                <strong>Parent Meeting — Razif Hassan</strong>
+                <p>Discussion: Ahmad's IEP Goals Q3</p>
+              </div>
+              <span class="sched-badge" style="background:rgba(99,102,241,0.2);color:#6366F1">Confirmed</span>
+            </div>
+            <div class="sched-item">
+              <div class="sched-time">2:00 PM</div>
+              <div class="sched-body">
+                <strong>Parent Meeting — Siti Rashidah</strong>
+                <p>Quarterly Review: Nur Insyirah</p>
+              </div>
+              <span class="sched-badge" style="background:rgba(245,158,11,0.2);color:#F59E0B">Pending</span>
+            </div>
+            <div class="sched-item">
+              <div class="sched-time">4:00 PM</div>
+              <div class="sched-body">
+                <strong>Staff Meeting</strong>
+                <p>Monthly curriculum review</p>
+              </div>
+              <span class="sched-badge" style="background:rgba(16,185,129,0.2);color:#10B981">Done</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUDENT LIST PREVIEW -->
+      <div class="glass-card" style="margin-top:1.5rem">
+        <div class="widget-header">
+          <h3>Student Overview</h3>
+          <button class="btn-ghost-sm" onclick="showPage('students')">View All Students →</button>
+        </div>
+        <div class="student-table">
+          <div class="st-header">
+            <span>Student</span><span>Condition</span><span>Today's Status</span><span>Parent Contact</span><span>Action</span>
+          </div>
+          <div class="st-row" onclick="showPage('students')">
+            <div class="st-name"><div class="mini-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">AH</div>Ahmad Hairul</div>
+            <span class="condition-badge">Autism Spectrum</span>
+            <span class="status-badge good">Present · Good</span>
+            <span>Razif Hassan</span>
+            <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('messaging')">Message</button>
+          </div>
+          <div class="st-row" onclick="showPage('students')">
+            <div class="st-name"><div class="mini-avatar" style="background:linear-gradient(135deg,#10B981,#059669)">NI</div>Nur Insyirah</div>
+            <span class="condition-badge">Down Syndrome</span>
+            <span class="status-badge good">Present · Great</span>
+            <span>Siti Rashidah</span>
+            <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('messaging')">Message</button>
+          </div>
+          <div class="st-row" onclick="showPage('students')">
+            <div class="st-name"><div class="mini-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">MF</div>Muhammad Farhan</div>
+            <span class="condition-badge">ADHD</span>
+            <span class="status-badge warn">Present · Needs Attention</span>
+            <span>Ahmad Mustafa</span>
+            <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('messaging')">Message</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- PARENT DASHBOARD -->
+<div class="page" id="page-dashboard-parent">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#pg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="pg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <div class="sidebar-user"><div class="sidebar-avatar" style="background:linear-gradient(135deg,#10B981,#059669)">RH</div><div><strong>Razif Hassan</strong><small>Parent · Ahmad Hairul</small></div></div>
+      <nav class="sidebar-nav">
+        <a class="slink active" onclick="showPage('dashboard-parent')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink" onclick="showPage('messaging')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages</a>
+        <a class="slink" onclick="showPage('appointments')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+        <a class="slink" onclick="showPage('gallery')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="showPage('home')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <div><h1>Welcome, Encik Razif!</h1><p class="muted">Ahmad Hairul's updates for today</p></div>
+        <button class="btn-primary" onclick="showPage('appointments')">Book Appointment</button>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-card" style="--accent:#10B981"><div class="kpi-icon" style="background:rgba(16,185,129,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="kpi-data"><span class="kpi-num">Good</span><span class="kpi-lbl">Today's Status</span></div></div>
+        <div class="kpi-card" style="--accent:#6366F1"><div class="kpi-icon" style="background:rgba(99,102,241,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div class="kpi-data"><span class="kpi-num">78%</span><span class="kpi-lbl">IEP Progress</span></div></div>
+        <div class="kpi-card" style="--accent:#F59E0B"><div class="kpi-icon" style="background:rgba(245,158,11,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><div class="kpi-data"><span class="kpi-num">Mon</span><span class="kpi-lbl">Next Meeting</span></div></div>
+        <div class="kpi-card" style="--accent:#EC4899"><div class="kpi-icon" style="background:rgba(236,72,153,0.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC4899" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="kpi-data"><span class="kpi-num">1</span><span class="kpi-lbl">New Message</span></div></div>
+      </div>
+      <div class="dash-cols">
+        <div class="glass-card dash-widget">
+          <div class="widget-header"><h3>Today's Progress Report</h3><button class="btn-ghost-sm" onclick="showPage('progress')">Full Report →</button></div>
+          <div class="progress-bars">
+            <div class="prog-item"><span>Communication Skills</span><div class="prog-bar"><div class="prog-fill" style="width:72%;background:linear-gradient(90deg,#6366F1,#8B5CF6)"></div></div><span>72%</span></div>
+            <div class="prog-item"><span>Social Interaction</span><div class="prog-bar"><div class="prog-fill" style="width:65%;background:linear-gradient(90deg,#10B981,#059669)"></div></div><span>65%</span></div>
+            <div class="prog-item"><span>Motor Skills</span><div class="prog-bar"><div class="prog-fill" style="width:80%;background:linear-gradient(90deg,#F59E0B,#EF4444)"></div></div><span>80%</span></div>
+            <div class="prog-item"><span>Academic Tasks</span><div class="prog-bar"><div class="prog-fill" style="width:55%;background:linear-gradient(90deg,#06B6D4,#3B82F6)"></div></div><span>55%</span></div>
+          </div>
+          <div class="teacher-note">
+            <strong>Teacher's Note:</strong>
+            <p>Ahmad had a great session today! He successfully completed his color-sorting activity and participated well in group circle time. Keep practicing counting at home.</p>
+          </div>
+        </div>
+        <div class="glass-card dash-widget">
+          <div class="widget-header"><h3>Recent Gallery</h3><button class="btn-ghost-sm" onclick="showPage('gallery')">View All →</button></div>
+          <div class="mini-gallery">
+            <div class="mini-photo" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)" onclick="showPage('gallery')"><span>Art Class</span></div>
+            <div class="mini-photo" style="background:linear-gradient(135deg,#10B981,#059669)" onclick="showPage('gallery')"><span>PE Activity</span></div>
+            <div class="mini-photo" style="background:linear-gradient(135deg,#F59E0B,#EF4444)" onclick="showPage('gallery')"><span>Group Work</span></div>
+            <div class="mini-photo" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)" onclick="showPage('gallery')"><span>Story Time</span></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="page" id="page-dashboard-admin">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#ag)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="ag" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <div class="sidebar-user" id="adminSidebarUser"><div class="sidebar-avatar" style="background:linear-gradient(135deg,#EF4444,#F97316)">AD</div><div><strong>Admin PTCS</strong><small>System Administrator</small></div></div>
+      <nav class="sidebar-nav">
+        <a class="slink active" onclick="showPage('dashboard-admin')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard
+        </a>
+        <a class="slink" onclick="showAdminTab('users')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> User Management
+        </a>
+        <a class="slink" onclick="showAdminTab('appointments')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> All Appointments
+        </a>
+        <a class="slink" onclick="showAdminTab('students')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg> Students
+        </a>
+        <a class="slink" onclick="showAdminTab('gallery')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery
+        </a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="signOut()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        Sign Out
+      </button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <h1>Admin Control Panel</h1>
+        <p class="muted">System overview and management</p>
+      </div>
+
+      <!-- KPI CARDS -->
+      <div class="kpi-grid" id="adminKpis">
+        <div class="kpi-card">
+          <div class="kpi-icon" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="kpi-info"><span class="kpi-label">Total Users</span><span class="kpi-num" id="adminStatUsers">—</span></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="background:linear-gradient(135deg,#10B981,#059669)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="kpi-info"><span class="kpi-label">Total Students</span><span class="kpi-num" id="adminStatStudents">—</span></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="kpi-info"><span class="kpi-label">Total Messages</span><span class="kpi-num" id="adminStatMessages">—</span></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="background:linear-gradient(135deg,#06B6D4,#3B82F6)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div class="kpi-info"><span class="kpi-label">Appointments</span><span class="kpi-num" id="adminStatAppts">—</span></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          </div>
+          <div class="kpi-info"><span class="kpi-label">Gallery Items</span><span class="kpi-num" id="adminStatGallery">—</span></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="background:linear-gradient(135deg,#14B8A6,#6366F1)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <div class="kpi-info"><span class="kpi-label">Progress Reports</span><span class="kpi-num" id="adminStatReports">—</span></div>
+        </div>
+      </div>
+
+      <!-- TABS -->
+      <div class="admin-tabs" id="adminTabs">
+        <button class="admin-tab active" onclick="showAdminTab('users')">User Management</button>
+        <button class="admin-tab" onclick="showAdminTab('appointments')">All Appointments</button>
+        <button class="admin-tab" onclick="showAdminTab('students')">Students</button>
+        <button class="admin-tab" onclick="showAdminTab('gallery')">Gallery</button>
+      </div>
+
+      <!-- TAB: USER MANAGEMENT -->
+      <div class="admin-panel active" id="adminPanel-users">
+        <div class="glass-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+            <h3 style="font-size:1rem;font-weight:700">All System Users</h3>
+            <input type="text" placeholder="Search users..." oninput="filterAdminUsers(this.value)" style="padding:0.4rem 0.8rem;background:var(--glass);border:1px solid var(--glass-border);border-radius:8px;color:var(--text);font-size:0.85rem;width:200px">
+          </div>
+          <div id="adminUserTable"></div>
+        </div>
+      </div>
+
+      <!-- TAB: ALL APPOINTMENTS -->
+      <div class="admin-panel" id="adminPanel-appointments">
+        <div class="glass-card">
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem">All Appointments</h3>
+          <div id="adminApptTable"></div>
+        </div>
+      </div>
+
+      <!-- TAB: STUDENTS -->
+      <div class="admin-panel" id="adminPanel-students">
+        <div class="glass-card">
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem">All Students</h3>
+          <div id="adminStudentTable"></div>
+        </div>
+      </div>
+
+      <!-- TAB: GALLERY -->
+      <div class="admin-panel" id="adminPanel-gallery">
+        <div class="glass-card">
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem">Gallery Items</h3>
+          <div id="adminGalleryGrid" class="photo-grid"></div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- MESSAGING PAGE -->
+<div class="page" id="page-messaging">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#msg-g)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="msg-g" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <nav class="sidebar-nav">
+        <a class="slink" onclick="showPage('dashboard-teacher')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages</a>
+        <a class="slink" onclick="showPage('progress')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Progress</a>
+        <a class="slink" onclick="showPage('appointments')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+        <a class="slink" onclick="showPage('gallery')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="showPage('home')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
+    </aside>
+    <main class="dash-main" style="padding:0">
+      <div class="chat-layout">
+        <div class="chat-list">
+          <div class="chat-list-header">
+            <h3>Messages</h3>
+            <button class="btn-primary" style="padding:0.4rem 0.8rem;font-size:0.8rem" onclick="alert('New conversation started!')">+ New</button>
+          </div>
+          <div class="chat-search"><input type="text" placeholder="Search conversations..." oninput="filterChats(this.value)"></div>
+          <div class="conv-list" id="convList">
+            <div class="conv-item active" onclick="openChat('Razif Hassan','RH','linear-gradient(135deg,#6366F1,#8B5CF6)','Ahmad Hairul\'s Parent')">
+              <div class="conv-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">RH</div>
+              <div class="conv-body"><strong>Razif Hassan</strong><p>Assalamualaikum, boleh...</p></div>
+              <div class="conv-meta"><small>10m</small><div class="msg-dot"></div></div>
+            </div>
+            <div class="conv-item" onclick="openChat('Nor Khatijah','NK','linear-gradient(135deg,#10B981,#059669)','Nur Insyirah\'s Parent')">
+              <div class="conv-avatar" style="background:linear-gradient(135deg,#10B981,#059669)">NK</div>
+              <div class="conv-body"><strong>Nor Khatijah</strong><p>Thank you for today's...</p></div>
+              <div class="conv-meta"><small>1h</small><div class="msg-dot"></div></div>
+            </div>
+            <div class="conv-item" onclick="openChat('Ahmad Mustafa','AM','linear-gradient(135deg,#F59E0B,#EF4444)','Muhammad Farhan\'s Parent')">
+              <div class="conv-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">AM</div>
+              <div class="conv-body"><strong>Ahmad Mustafa</strong><p>Can we reschedule...</p></div>
+              <div class="conv-meta"><small>Yesterday</small></div>
+            </div>
+            <div class="conv-item" onclick="openChat('Siti Rashidah','SR','linear-gradient(135deg,#EC4899,#8B5CF6)','Azlan\'s Parent')">
+              <div class="conv-avatar" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)">SR</div>
+              <div class="conv-body"><strong>Siti Rashidah</strong><p>Good afternoon teacher</p></div>
+              <div class="conv-meta"><small>Mon</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="chat-window" id="chatWindow">
+          <div class="chat-win-header" id="chatHeader">
+            <div class="conv-avatar" id="chatAvatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">RH</div>
+            <div><strong id="chatName">Razif Hassan</strong><small id="chatSub">Ahmad Hairul's Parent · Online</small></div>
+            <div class="chat-actions">
+              <button class="btn-ghost-sm" onclick="showPage('appointments')">Schedule Meeting</button>
+            </div>
+          </div>
+          <div class="chat-messages" id="chatMessages">
+            <div class="msg-bubble received"><p>Assalamualaikum Cikgu Amirah, macam mana Ahmad hari ini?</p><small>9:12 AM</small></div>
+            <div class="msg-bubble sent"><p>Waalaikumsalam Encik Razif! Ahmad sangat baik hari ini. Dia berjaya siapkan aktiviti menyusun warna dengan baik.</p><small>9:15 AM</small></div>
+            <div class="msg-bubble received"><p>Alhamdulillah! Terima kasih banyak-banyak. Boleh saya tahu aktiviti apa yang patut saya buat dengan dia di rumah?</p><small>9:18 AM</small></div>
+            <div class="msg-bubble sent"><p>Saya cadangkan latihan mengira 1-10 dengan benda-benda di rumah. Juga, teruskan latihan bercakap dengan Ahmad setiap hari.</p><small>9:20 AM</small></div>
+            <div class="msg-date-divider">Today</div>
+            <div class="msg-bubble received"><p>Boleh saya jumpa Cikgu minggu depan untuk bincang lebih lanjut tentang IEP Ahmad?</p><small>10:45 AM</small></div>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" id="msgInput" placeholder="Type a message..." onkeypress="handleMsgKey(event)">
+            <input type="file" id="fileInput" style="display:none" onchange="handleFileSelect(this)">
+            <button class="btn-ghost-sm" onclick="attachFile()" title="Attach file">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+            </button>
+            <button class="btn-primary" onclick="sendMessage()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- PROGRESS PAGE -->
+<div class="page" id="page-progress">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#prg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="prg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <nav class="sidebar-nav">
+        <a class="slink" onclick="showPage('dashboard-teacher')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink" onclick="showPage('messaging')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages</a>
+        <a class="slink active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Progress</a>
+        <a class="slink" onclick="showPage('appointments')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+        <a class="slink" onclick="showPage('gallery')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="showPage('home')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <div><h1>Progress Reports</h1><p class="muted">Track student development & IEP goals</p></div>
+        <button class="btn-primary" id="submitReportBtn" onclick="submitReport()">+ Submit Report</button>
+      </div>
+      <div class="student-select-row">
+        <select class="glass-select" id="progressStudentSel" onchange="loadStudentProgress(this.value)">
+          <option value="1">Ahmad Hairul — Autism Spectrum</option>
+          <option value="2">Nur Insyirah — Down Syndrome</option>
+          <option value="3">Muhammad Farhan — ADHD</option>
+        </select>
+        <select class="glass-select">
+          <option>June 2026</option><option>May 2026</option><option>April 2026</option>
+        </select>
+        <button class="btn-ghost" onclick="alert('Report downloaded as PDF!')">Download PDF</button>
+      </div>
+      <div class="progress-grid">
+        <div class="glass-card">
+          <h3>IEP Goal Progress</h3>
+          <div class="iep-goals">
+            <div class="iep-item">
+              <div class="iep-header"><span>Can identify 5 colors</span><span class="iep-pct">85%</span></div>
+              <div class="prog-bar"><div class="prog-fill" style="width:85%;background:linear-gradient(90deg,#6366F1,#8B5CF6)"></div></div>
+              <small class="muted">Target: 90% by August 2026</small>
+            </div>
+            <div class="iep-item">
+              <div class="iep-header"><span>Can count 1–10</span><span class="iep-pct">70%</span></div>
+              <div class="prog-bar"><div class="prog-fill" style="width:70%;background:linear-gradient(90deg,#10B981,#059669)"></div></div>
+              <small class="muted">Target: 80% by August 2026</small>
+            </div>
+            <div class="iep-item">
+              <div class="iep-header"><span>Communicates needs verbally</span><span class="iep-pct">60%</span></div>
+              <div class="prog-bar"><div class="prog-fill" style="width:60%;background:linear-gradient(90deg,#F59E0B,#EF4444)"></div></div>
+              <small class="muted">Target: 75% by August 2026</small>
+            </div>
+            <div class="iep-item">
+              <div class="iep-header"><span>Participates in group activities</span><span class="iep-pct">78%</span></div>
+              <div class="prog-bar"><div class="prog-fill" style="width:78%;background:linear-gradient(90deg,#EC4899,#8B5CF6)"></div></div>
+              <small class="muted">Target: 85% by August 2026</small>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card">
+          <h3>Behavioral Log — This Week</h3>
+          <div class="behavior-log">
+            <div class="behav-row"><span class="day-badge">Mon</span><div class="behav-dots"><span class="bdot green" title="Positive"></span><span class="bdot green"></span><span class="bdot yellow"></span><span class="bdot green"></span></div><small>Excellent engagement</small></div>
+            <div class="behav-row"><span class="day-badge">Tue</span><div class="behav-dots"><span class="bdot yellow"></span><span class="bdot yellow"></span><span class="bdot red"></span><span class="bdot yellow"></span></div><small>Meltdown during transition</small></div>
+            <div class="behav-row"><span class="day-badge">Wed</span><div class="behav-dots"><span class="bdot green"></span><span class="bdot green"></span><span class="bdot green"></span><span class="bdot green"></span></div><small>Best day this week!</small></div>
+            <div class="behav-row"><span class="day-badge">Thu</span><div class="behav-dots"><span class="bdot green"></span><span class="bdot yellow"></span><span class="bdot green"></span><span class="bdot green"></span></div><small>Good overall</small></div>
+            <div class="behav-row"><span class="day-badge">Fri</span><div class="behav-dots"><span class="bdot green"></span><span class="bdot green"></span><span class="bdot green"></span><span class="bdot yellow"></span></div><small>Happy and cooperative</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card" style="margin-top:1.5rem">
+        <h3>Submit Daily Report</h3>
+        <form onsubmit="submitReport(event)" class="report-form">
+          <div class="form-row">
+            <div class="form-group"><label>Student</label><select class="glass-select"><option>Ahmad Hairul</option><option>Nur Insyirah</option><option>Muhammad Farhan</option></select></div>
+            <div class="form-group"><label>Date</label><input type="date" value="2026-06-15"></div>
+            <div class="form-group"><label>Overall Mood</label><select class="glass-select"><option>Excellent</option><option>Good</option><option>Fair</option><option>Needs Support</option></select></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Communication (1-10)</label><input type="range" min="1" max="10" value="8" oninput="this.nextElementSibling.textContent=this.value"><span class="range-val">8</span></div>
+            <div class="form-group"><label>Social Skills (1-10)</label><input type="range" min="1" max="10" value="7" oninput="this.nextElementSibling.textContent=this.value"><span class="range-val">7</span></div>
+          </div>
+          <div class="form-group"><label>Teacher's Notes</label><textarea rows="3" placeholder="Describe today's activities and observations..."></textarea></div>
+          <button type="submit" class="btn-primary" id="submitReportFormBtn">Submit Report</button>
+        </form>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- APPOINTMENTS PAGE -->
+<div class="page" id="page-appointments">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#apg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="apg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <nav class="sidebar-nav">
+        <a class="slink" onclick="showPage('dashboard-teacher')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink" onclick="showPage('messaging')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages</a>
+        <a class="slink" onclick="showPage('progress')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Progress</a>
+        <a class="slink active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+        <a class="slink" onclick="showPage('gallery')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="showPage('home')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <div><h1>Appointment Scheduling</h1><p class="muted">Manage meetings and events</p></div>
+        <button class="btn-primary" onclick="showBookingModal()">+ Book Appointment</button>
+      </div>
+      <div class="cal-layout">
+        <div class="glass-card calendar-card">
+          <div class="cal-header">
+            <button class="btn-ghost-sm" onclick="prevMonth()">&#8249;</button>
+            <h3 id="calTitle">June 2026</h3>
+            <button class="btn-ghost-sm" onclick="nextMonth()">&#8250;</button>
+          </div>
+          <div class="cal-grid">
+            <div class="cal-day-hdr">Sun</div><div class="cal-day-hdr">Mon</div><div class="cal-day-hdr">Tue</div><div class="cal-day-hdr">Wed</div><div class="cal-day-hdr">Thu</div><div class="cal-day-hdr">Fri</div><div class="cal-day-hdr">Sat</div>
+          </div>
+          <div class="cal-days" id="calDays"></div>
+          <div class="cal-legend">
+            <span><span class="dot" style="background:#10B981"></span>Appointment</span>
+            <span><span class="dot" style="background:#F87171"></span>Public Holiday</span>
+            <span><span class="dot" style="background:#FCD34D"></span>National Day</span>
+            <span><span class="dot" style="background:#F59E0B"></span>Exam / Busy</span>
+          </div>
+        </div>
+        <div class="appt-panel">
+          <div class="glass-card" style="margin-bottom:1rem">
+            <h3>Upcoming Appointments</h3>
+            <div class="appt-list">
+              <div class="appt-item">
+                <div class="appt-date-badge"><span>15</span><small>Jun</small></div>
+                <div class="appt-body"><strong>Razif Hassan</strong><p>Ahmad's IEP Review · 9:00 AM</p></div>
+                <span class="sched-badge" style="background:rgba(99,102,241,0.2);color:#6366F1">Confirmed</span>
+              </div>
+              <div class="appt-item">
+                <div class="appt-date-badge"><span>15</span><small>Jun</small></div>
+                <div class="appt-body"><strong>Siti Rashidah</strong><p>Nur Insyirah Review · 2:00 PM</p></div>
+                <span class="sched-badge" style="background:rgba(245,158,11,0.2);color:#F59E0B">Pending</span>
+              </div>
+              <div class="appt-item">
+                <div class="appt-date-badge"><span>18</span><small>Jun</small></div>
+                <div class="appt-body"><strong>Ahmad Mustafa</strong><p>Farhan Progress · 10:00 AM</p></div>
+                <span class="sched-badge" style="background:rgba(16,185,129,0.2);color:#10B981">Confirmed</span>
+              </div>
+              <div class="appt-item">
+                <div class="appt-date-badge"><span>22</span><small>Jun</small></div>
+                <div class="appt-body"><strong>School Event</strong><p>Special Needs Day · All Day</p></div>
+                <span class="sched-badge" style="background:rgba(236,72,153,0.2);color:#EC4899">Event</span>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card">
+            <h3>Quick Book</h3>
+            <form onsubmit="bookAppt(event)">
+              <div class="form-group"><label>Parent/Guardian</label><select class="glass-select"><option>Razif Hassan</option><option>Nor Khatijah</option><option>Ahmad Mustafa</option><option>Siti Rashidah</option></select></div>
+              <div class="form-group"><label>Date</label><input type="date" value="2026-06-22"></div>
+              <div class="form-group"><label>Time</label><input type="time" value="09:00"></div>
+              <div class="form-group"><label>Purpose</label><select class="glass-select"><option>IEP Review</option><option>Progress Discussion</option><option>Behavioral Concern</option><option>General Meeting</option></select></div>
+              <div class="form-group"><label>Notes</label><textarea rows="2" placeholder="Additional notes..."></textarea></div>
+              <button type="submit" class="btn-primary" style="width:100%">Confirm Booking</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- GALLERY PAGE -->
+<div class="page" id="page-gallery">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#gg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="gg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <nav class="sidebar-nav">
+        <a class="slink" onclick="showPage('dashboard-teacher')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink" onclick="showPage('messaging')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages</a>
+        <a class="slink" onclick="showPage('progress')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Progress</a>
+        <a class="slink" onclick="showPage('appointments')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+        <a class="slink active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Gallery</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="showPage('home')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <div><h1>Activity Gallery</h1><p class="muted">Share classroom moments with parents</p></div>
+        <button class="btn-primary" id="uploadPhotoBtn" onclick="uploadPhoto()">+ Upload Photo</button>
+      </div>
+      <div class="gallery-filters">
+        <button class="filter-btn active" onclick="filterGallery('all',this)">All</button>
+        <button class="filter-btn" onclick="filterGallery('art',this)">Art & Craft</button>
+        <button class="filter-btn" onclick="filterGallery('pe',this)">Physical Education</button>
+        <button class="filter-btn" onclick="filterGallery('social',this)">Social Activities</button>
+        <button class="filter-btn" onclick="filterGallery('learning',this)">Learning</button>
+      </div>
+      <div class="photo-grid" id="photoGrid">
+        <div class="photo-card" data-cat="art" onclick="viewPhoto(this)">
+          <div class="photo-img" style="background:linear-gradient(135deg,#6366F1 0%,#EC4899 100%)">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <div class="photo-info"><strong>Finger Painting Session</strong><p>Art Class · Cikgu Amirah · June 14</p><div class="photo-likes"><svg width="14" height="14" viewBox="0 0 24 24" fill="#EC4899" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> 12 likes · 3 comments</div></div>
+        </div>
+        <div class="photo-card" data-cat="pe" onclick="viewPhoto(this)">
+          <div class="photo-img" style="background:linear-gradient(135deg,#10B981 0%,#06B6D4 100%)">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+          <div class="photo-info"><strong>Ball Games Activity</strong><p>PE Class · Cikgu Amirah · June 13</p><div class="photo-likes"><svg width="14" height="14" viewBox="0 0 24 24" fill="#EC4899" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> 18 likes · 5 comments</div></div>
+        </div>
+        <div class="photo-card" data-cat="social" onclick="viewPhoto(this)">
+          <div class="photo-img" style="background:linear-gradient(135deg,#F59E0B 0%,#EF4444 100%)">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="photo-info"><strong>Group Circle Time</strong><p>Morning Session · June 12</p><div class="photo-likes"><svg width="14" height="14" viewBox="0 0 24 24" fill="#EC4899" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> 24 likes · 8 comments</div></div>
+        </div>
+        <div class="photo-card" data-cat="learning" onclick="viewPhoto(this)">
+          <div class="photo-img" style="background:linear-gradient(135deg,#8B5CF6 0%,#3B82F6 100%)">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="photo-info"><strong>Story Reading Time</strong><p>Language Class · June 11</p><div class="photo-likes"><svg width="14" height="14" viewBox="0 0 24 24" fill="#EC4899" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> 20 likes · 6 comments</div></div>
+        </div>
+        <div class="photo-card" data-cat="art" onclick="viewPhoto(this)">
+          <div class="photo-img" style="background:linear-gradient(135deg,#EC4899 0%,#F59E0B 100%)">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <div class="photo-info"><strong>Coloring Activity</strong><p>Art Class · June 10</p><div class="photo-likes"><svg width="14" height="14" viewBox="0 0 24 24" fill="#EC4899" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> 15 likes · 4 comments</div></div>
+        </div>
+        <div class="photo-card" data-cat="social" onclick="viewPhoto(this)">
+          <div class="photo-img" style="background:linear-gradient(135deg,#14B8A6 0%,#6366F1 100%)">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <div class="photo-info"><strong>Snack Time Together</strong><p>Social Skills · June 9</p><div class="photo-likes"><svg width="14" height="14" viewBox="0 0 24 24" fill="#EC4899" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> 28 likes · 10 comments</div></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- STUDENTS PAGE -->
+<div class="page" id="page-students">
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="url(#stg)"/><path d="M8 10h16M8 16h10M8 22h13" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="22" r="4" fill="#10B981"/><defs><linearGradient id="stg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs></svg><span>PTCS</span></div>
+      <nav class="sidebar-nav">
+        <a class="slink" onclick="showPage('dashboard-teacher')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard</a>
+        <a class="slink" onclick="showPage('messaging')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Messages</a>
+        <a class="slink active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Students</a>
+        <a class="slink" onclick="showPage('progress')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Progress</a>
+        <a class="slink" onclick="showPage('appointments')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Schedule</a>
+      </nav>
+      <button class="btn-ghost sidebar-logout" onclick="showPage('home')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-header">
+        <div><h1>Student Profiles</h1><p class="muted">Class 6A — Special Education · 18 Students</p></div>
+        <button class="btn-primary" onclick="alert('Add student form opened!')">+ Add Student</button>
+      </div>
+      <div class="student-cards">
+        <div class="student-profile-card" onclick="viewStudent('Ahmad Hairul')">
+          <div class="profile-header" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">
+            <div class="profile-avatar-lg">AH</div>
+          </div>
+          <div class="profile-body">
+            <h3>Ahmad Hairul</h3>
+            <span class="condition-badge">Autism Spectrum Disorder</span>
+            <div class="profile-meta"><span>Age: 12</span><span>IC: 140302-XX-XXXX</span></div>
+            <div class="profile-meta"><span>Parent: Razif Hassan</span></div>
+            <div class="iep-mini"><strong>IEP Progress: 72%</strong><div class="prog-bar"><div class="prog-fill" style="width:72%;background:linear-gradient(90deg,#6366F1,#8B5CF6)"></div></div></div>
+            <div class="profile-actions">
+              <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('messaging')">Message Parent</button>
+              <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('progress')">View Report</button>
+            </div>
+          </div>
+        </div>
+        <div class="student-profile-card" onclick="viewStudent('Nur Insyirah')">
+          <div class="profile-header" style="background:linear-gradient(135deg,#10B981,#059669)">
+            <div class="profile-avatar-lg">NI</div>
+          </div>
+          <div class="profile-body">
+            <h3>Nur Insyirah</h3>
+            <span class="condition-badge">Down Syndrome</span>
+            <div class="profile-meta"><span>Age: 11</span><span>IC: 150514-XX-XXXX</span></div>
+            <div class="profile-meta"><span>Parent: Siti Rashidah</span></div>
+            <div class="iep-mini"><strong>IEP Progress: 85%</strong><div class="prog-bar"><div class="prog-fill" style="width:85%;background:linear-gradient(90deg,#10B981,#059669)"></div></div></div>
+            <div class="profile-actions">
+              <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('messaging')">Message Parent</button>
+              <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('progress')">View Report</button>
+            </div>
+          </div>
+        </div>
+        <div class="student-profile-card" onclick="viewStudent('Muhammad Farhan')">
+          <div class="profile-header" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">
+            <div class="profile-avatar-lg">MF</div>
+          </div>
+          <div class="profile-body">
+            <h3>Muhammad Farhan</h3>
+            <span class="condition-badge">ADHD</span>
+            <div class="profile-meta"><span>Age: 13</span><span>IC: 130828-XX-XXXX</span></div>
+            <div class="profile-meta"><span>Parent: Ahmad Mustafa</span></div>
+            <div class="iep-mini"><strong>IEP Progress: 60%</strong><div class="prog-bar"><div class="prog-fill" style="width:60%;background:linear-gradient(90deg,#F59E0B,#EF4444)"></div></div></div>
+            <div class="profile-actions">
+              <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('messaging')">Message Parent</button>
+              <button class="btn-ghost-sm" onclick="event.stopPropagation();showPage('progress')">View Report</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div class="toast" id="toast"></div>
+
+<!-- UPLOAD MODAL -->
+<div class="modal-overlay" id="uploadModalOverlay" onclick="closeUploadModal()">
+  <div class="modal glass-card" onclick="event.stopPropagation()" style="max-width:520px">
+    <div class="modal-header">
+      <h3>Upload Activity Photo</h3>
+      <button class="btn-ghost-sm" onclick="closeUploadModal()">✕</button>
+    </div>
+    <form id="uploadForm" onsubmit="submitUpload(event)">
+      <!-- Drop zone / file picker -->
+      <div class="upload-dropzone" onclick="document.getElementById('uploadFile').click()">
+        <div id="uploadPreviewWrap" style="display:none;margin-bottom:1rem">
+          <img id="uploadPreview" src="" alt="Preview" style="max-width:100%;max-height:220px;border-radius:12px;object-fit:cover">
+        </div>
+        <div id="uploadPlaceholder">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(99,102,241,0.7)" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Tap to choose a photo from your gallery</p>
+          <small>JPG, PNG, WEBP — max 10 MB</small>
+        </div>
+        <input type="file" id="uploadFile" accept="image/*" capture="environment"
+          style="display:none" onchange="previewUploadImage(this)">
+      </div>
+      <div class="form-group" style="margin-top:1rem">
+        <label>Title</label>
+        <input type="text" id="uploadTitle" placeholder="e.g. Art Class Activity">
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <input type="text" id="uploadDesc" placeholder="Brief description...">
+      </div>
+      <div class="form-group">
+        <label>Category</label>
+        <select id="uploadCat" class="glass-select">
+          <option value="art">Art &amp; Craft</option>
+          <option value="pe">Physical Education</option>
+          <option value="social">Social Activities</option>
+          <option value="learning">Learning</option>
+        </select>
+      </div>
+      <div style="display:flex;gap:0.75rem;margin-top:1rem">
+        <button type="button" class="btn-ghost" onclick="closeUploadModal()" style="flex:1">Cancel</button>
+        <button type="submit" class="btn-primary" style="flex:1">Upload Photo</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal glass-card" onclick="event.stopPropagation()">
+    <div class="modal-header"><h3>Book New Appointment</h3><button class="btn-ghost-sm" onclick="closeModal()">✕</button></div>
+    <form onsubmit="bookAppt(event)">
+      <div class="form-group"><label>Parent/Guardian</label><select class="glass-select"><option>Razif Hassan</option><option>Nor Khatijah</option><option>Ahmad Mustafa</option></select></div>
+      <div class="form-group"><label>Date & Time</label><input type="datetime-local" value="2026-06-22T09:00"></div>
+      <div class="form-group"><label>Meeting Type</label><select class="glass-select"><option>In-Person</option><option>Virtual (Video Call)</option></select></div>
+      <div class="form-group"><label>Purpose</label><textarea rows="2" placeholder="Purpose of meeting..."></textarea></div>
+      <div style="display:flex;gap:0.75rem;margin-top:1rem">
+        <button type="button" class="btn-ghost" onclick="closeModal()" style="flex:1">Cancel</button>
+        <button type="submit" class="btn-primary" style="flex:1">Confirm</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
